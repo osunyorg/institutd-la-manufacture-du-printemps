@@ -38,3 +38,7 @@ to = "/editions/"
 from = "/programme/archives-expositions/index.html"
 to = "/expositions/archives-expositions/"
 
+[[redirects]]
+from = "/agenda/2026/face-a-la-menace-de-lextreme-droite-nous-pouvons-agir/index.html"
+to = "/agenda/2026/face-au-danger-de-lextreme-droite-ne-restons-pas-muets/"
+
